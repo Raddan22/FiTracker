@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: 'postgres:16-alpine'
+    container_name: fitracker-db
+    restart: always
+    environment:
+      POSTGRES_DB: fitracker_db
+      POSTGRES_USER: fitracker_user
+      POSTGRES_PASSWORD: fitracker_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fitracker_user -d fitracker_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:

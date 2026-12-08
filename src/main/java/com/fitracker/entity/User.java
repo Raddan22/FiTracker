@@ -26,4 +26,18 @@ public class User {
 
     @Enumerated(EnumType.STRING)
     private Role role;
+
+    @Enumerated(EnumType.STRING)
+    private AgeCategory ageCategory;
+
+    @Enumerated(EnumType.STRING)
+    private HealthStatus healthStatus;
+
+    @Enumerated(EnumType.STRING)
+    private FitnessGoal fitnessGoal;
+
+    private Double height;
+    private Double weight;
+
+    private boolean isBlocked = false; // Для блокування користувача адміном
 }
