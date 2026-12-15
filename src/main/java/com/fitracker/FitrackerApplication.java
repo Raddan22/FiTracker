@@ -9,5 +9,4 @@ public class FitrackerApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(FitrackerApplication.class, args);
 	}
-
 }
