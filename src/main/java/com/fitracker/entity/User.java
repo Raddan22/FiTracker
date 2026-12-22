@@ -7,8 +7,8 @@ import lombok.*;
 @Table(name = "users")
 @Getter
 @Setter
-@NoArgsConstructor
-@AllArgsConstructor
+//@NoArgsConstructor
+//@AllArgsConstructor
 @Builder
 public class User {
 
@@ -39,5 +39,5 @@ public class User {
     private Double height;
     private Double weight;
 
-    private boolean isBlocked = false; // Для блокування користувача адміном
+    private boolean isBlocked = false;
 }

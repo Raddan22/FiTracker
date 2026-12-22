@@ -4,5 +4,5 @@ public enum HealthStatus {
     HEALTHY,
     SICK,
     INJURED,
-    FATIGUED  // Втомлений
+    FATIGUED
 }
